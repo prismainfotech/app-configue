@@ -1,0 +1,75 @@
+{
+  "id": "81",
+  "app_id": "5",
+  "package_name": "com.prisma.proofshot.camera.gps.timestamp",
+  "created_at": "2026-07-19 00:00:00",
+  "updated_at": "2026-09-09 15:26:51",
+  "status": "1",
+  "counter": "2",
+  "counter_native": "1",
+  "counter_native_list": "4",
+  "counter_banner": "1",
+  "other_counter": "1",
+  "image": "No Image",
+  "base_url": "",
+  "image_url": "",
+  "team_url": "",
+  "app_name": "Pediatric Medical Calculator",
+  "app_logo": "https://development.frontbitsolutions.com/file-upload-gallary/uploads/20260209091653-oneQ.png",
+  "app_version": "1.0",
+  "in_review_version": "1.0",
+  "share_app_url": "https://play.google.com/store/apps/details?id=com.prisma.proofshot.camera.gps.timestamp",
+  "privacy_policy_url": "https://medicinegeniusx1.blogspot.com/2026/02/privacy-policy.html",
+  "rating_url": "https://play.google.com/store/apps/details?id=com.prisma.proofshot.camera.gps.timestamp",
+  "update_url": "https://play.google.com/store/apps/details?id=com.prisma.proofshot.camera.gps.timestamp",
+  "update_title": "Pediatric",
+  "update_description": "Use for free application",
+  "force_update": "0",
+  "skip_update": "0",
+  "maintenance_mode": "0",
+  "maintenance_title": "Maintenance Title",
+  "maintenance_description": "Maintenance Description",
+  "maintenance_url": "https://play.google.com/store/apps/details?id=com.prisma.proofshot.camera.gps.timestamp",
+  "ad_show": "1",
+  "ads_manager": {
+  "interstitialAds": [
+    {
+      "unitId": "ca-app-pub-6519540176744855/8058146505",
+      "unitIdIOS": "ca-app-pub-6519540176744855/2343543561",
+      "adName": "",
+      "status": true
+    }
+  ],
+  "nativeAds": [
+    {
+      "unitId": "ca-app-pub-6519540176744855/4862539897",
+      "unitIdIOS": "ca-app-pub-6519540176744855/3932370098",
+      "adName": "",
+      "status": true
+    }
+  ],
+  "bannerAds": [
+    {
+      "unitId": "ca-app-pub-6519540176744855/7680274926",
+      "unitIdIOS": "ca-app-pub-6519540176744855/9184696776",
+      "adName": "",
+      "status": true
+    }
+  ],
+  "openAds": [
+    {
+      "unitId": "ca-app-pub-6519540176744855/2069277052",
+      "unitIdIOS": "ca-app-pub-6519540176744855/7680043419",
+      "adName": "",
+      "status": true
+    }
+  ]
+},
+  "extra": "",
+  "user_id": "1",
+  "security_key": "",
+  "adtype": "admob",
+  "redirect_url": "",
+  "tc": "https://medicinegeniusx1.blogspot.com/2026/02/terms-and-conditions.html",
+  "success": 0
+}
